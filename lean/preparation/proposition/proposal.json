@@ -1,0 +1,130 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Let $t$ be a positive odd integer.",
+      "id": "en-multiplier",
+      "lean_fragment": "∀ t : ℕ, 0 < t → Odd t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "设 $t$ 为正奇数。",
+      "id": "zh-multiplier",
+      "lean_fragment": "∀ t : ℕ, 0 < t → Odd t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The exponent $n$ ranges over $\\{1,2,3,\\ldots\\}$.",
+      "id": "en-exponents",
+      "lean_fragment": "(∀ n : ℕ, 0 < n → ¬ Nat.Prime (2 ^ n * t + 1)) →\n    ∃ N : ℕ, 0 < N ∧ ∀ n : ℕ, 0 < n →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "指数 $n$ 遍历 $\\{1,2,3,\\ldots\\}$。",
+      "id": "zh-exponents",
+      "lean_fragment": "(∀ n : ℕ, 0 < n → ¬ Nat.Prime (2 ^ n * t + 1)) →\n    ∃ N : ℕ, 0 < N ∧ ∀ n : ℕ, 0 < n →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$2^n t+1$ is composite for every positive integer $n$",
+      "id": "en-composite",
+      "lean_fragment": "(∀ n : ℕ, 0 < n → ¬ Nat.Prime (2 ^ n * t + 1))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "对每个正整数 $n$，$2^n t+1$ 都是合数",
+      "id": "zh-composite",
+      "lean_fragment": "(∀ n : ℕ, 0 < n → ¬ Nat.Prime (2 ^ n * t + 1))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Must there be a positive integer $N$, depending on $t$, such that $\\gcd(2^n t+1,N)>1$ for every positive integer $n$?",
+      "id": "en-gcd-witness",
+      "lean_fragment": "∃ N : ℕ, 0 < N ∧ ∀ n : ℕ, 0 < n → 1 < Nat.gcd (2 ^ n * t + 1) N",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "是否必定存在一个可依赖于 $t$ 的正整数 $N$，使对每个正整数 $n$ 都有 $\\gcd(2^n t+1,N)>1$？",
+      "id": "zh-gcd-witness",
+      "lean_fragment": "∃ N : ℕ, 0 < N ∧ ∀ n : ℕ, 0 < n → 1 < Nat.gcd (2 ^ n * t + 1) N",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Equivalently, must there be a finite set of primes such that every term has a divisor in that set?",
+      "id": "en-finite-cover",
+      "lean_fragment": "∃ N : ℕ, 0 < N ∧ ∀ n : ℕ, 0 < n → 1 < Nat.gcd (2 ^ n * t + 1) N",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "等价地，是否必定存在一个有限素数集，使序列每项都能被该集合中的某个素数整除？",
+      "id": "zh-finite-cover",
+      "lean_fragment": "∃ N : ℕ, 0 < N ∧ ∀ n : ℕ, 0 < n → 1 < Nat.gcd (2 ^ n * t + 1) N",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-c97c9a15e5310a1b645bb4942efd7b4a68ce34b8",
+  "reading": {
+    "en": {
+      "contribution": "The Lean target formalizes the book's question using one positive integer whose greatest common divisor with each term exceeds one. Its prime divisors give the finite covering set, and the product of any finite covering set gives such an integer.",
+      "credit": "Paul Erdős and Ronald L. Graham asked the question in their 1980 monograph. Wacław Sierpiński constructed infinitely many covered examples. Anatoly S. Izotov proved that certain fourth powers are Sierpiński numbers. Michael Filaseta, Carrie Finch, and Mark Kozek reported computations suggesting that one such fourth power may lack a finite prime cover.",
+      "motivation": "Multiplying a fixed positive odd integer by successive positive powers of two and adding one to each product can give a sequence of composite numbers. The question asks whether one finite set of primes always contains a divisor of every term.",
+      "statement": "Let $t$ be a positive odd integer such that $2^n t+1$ is composite for every positive integer $n$. Must there be a positive integer $N$, depending on $t$, such that $\\gcd(2^n t+1,N)>1$ for every positive integer $n$? Equivalently, must there be a finite set of primes such that every term has a divisor in that set?",
+      "title": "Finite prime covers for Sierpiński numbers"
+    },
+    "zh": {
+      "contribution": "Lean 目标采用原书的最大公因数表述，要求同一个正整数与序列每项的最大公因数都大于一。取这个整数的全部素因子便得到有限覆盖集。反过来，取有限覆盖集中全部素数的乘积便得到这样的整数。",
+      "credit": "保罗·埃尔德什和罗纳德·格雷厄姆在一九八零年的专著中提出此问。瓦茨瓦夫·谢尔宾斯基构造了无穷多个具有有限素数覆盖的例子。阿纳托利·伊佐托夫证明某些四次幂是谢尔宾斯基数。迈克尔·菲拉塞塔、卡丽·芬奇和马克·科泽克的计算提示，其中一个四次幂可能没有有限素数覆盖。",
+      "motivation": "将一个正奇数依次乘以二的各个正整数次幂，再加一，所得各项可能全是合数。原题问的是，能否总用同一个有限素数集为序列的每一项提供素因子。",
+      "statement": "设 $t$ 为正奇数，并且对每个正整数 $n$，$2^n t+1$ 都是合数。是否必定存在一个可依赖于 $t$ 的正整数 $N$，使对每个正整数 $n$ 都有 $\\gcd(2^n t+1,N)>1$？等价地，是否必定存在一个有限素数集，使序列每项都能被该集合中的某个素数整除？",
+      "title": "谢尔宾斯基数的有限素数覆盖问题"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-045315-DFF2-FinitePrimeCoversForSierpinskiNumbers",
+  "review_scope": {
+    "boundary_cases": "A positive exponent makes every term at least three. The multiplier one fails at exponent one. For any admissible multiplier, the term at exponent zero is even and at least four. Adjoining two to a positive-exponent cover extends it to exponent zero. A witness equal to one cannot satisfy the greatest common divisor bound.",
+    "correspondence": {
+      "conclusion": "For each multiplier satisfying the hypotheses there is a positive integer, chosen before the exponent in the conclusion, whose greatest common divisor with every term is greater than one.",
+      "correspondence": "A common divisor greater than one has a prime factor, so factoring the witness integer supplies a finite prime cover. Conversely the product of the covering primes is a positive witness for the greatest common divisor condition.",
+      "definitions": "The sequence term is the product of the multiplier and the indicated power of two, plus one. On this domain a nonprime term is composite. A finite prime cover supplies at least one prime divisor of each term from a single finite set.",
+      "hypotheses": "The multiplier is a positive odd integer. At every positive integer exponent the corresponding term is composite, expressed as nonprimality in the natural numbers.",
+      "reviewer": "site-review-vOR4Dqih2f1DsZOFpEFDBr5R1q8f-Kdw_FCHrGI0SOA",
+      "scope": "The target follows the universal question on printed page 27. The adjacent Lucas sequence and prime-product questions have separate domains. The index asks for a counterexample to the same universal claim.",
+      "source_statement": "The question on printed page 27 of Erdős and Graham's 1980 monograph asks whether every fixed odd multiplier whose positive-exponent terms are never prime admits one positive integer having greatest common divisor greater than one with every term."
+    },
+    "dependencies": "The fixed declaration imports Mathlib and uses natural-number arithmetic, oddness, primality and greatest common divisors. The correspondence with finite covers uses prime divisibility and finite products.",
+    "domains": "Natural numbers with positivity restrictions represent the multiplier, the exponents and the witness integer. Oddness restricts the multiplier alone. The original page discusses a least positive example, and the index explicitly specifies positive odd multipliers.",
+    "nonvacuity": "Selfridge's multiplier 78557 supplies an instance. The primes 3, 5, 7, 13, 19, 37 and 73 cover all 36 exponent classes modulo 36, and every term at a positive exponent is larger than each of these primes.",
+    "preparer": "site-publication-c97c9a15e5310a1b645bb4942efd7b4a68ce34b8",
+    "reviewer": "site-review-vOR4Dqih2f1DsZOFpEFDBr5R1q8f-Kdw_FCHrGI0SOA",
+    "source_sha256": "1c8f5820cf3520afad5e4da4bb939138e55822f7a751047a1667f975ab89667a",
+    "target_digest": "d71733ebac8429fe8d8f8af53dd143ba5785e346392ef5835de6ae1547d5bce9"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Paul Erdős",
+      "Ronald L. Graham"
+    ],
+    "locator": "Section 3, Covering Congruences, printed page 27, the question beginning with a fixed odd multiplier and positive exponents.",
+    "path": "README.md",
+    "prior_credit": "Wacław Sierpiński constructed infinitely many examples with finite covering sets. Anatoly S. Izotov proved that certain fourth powers are Sierpiński numbers. Michael Filaseta, Carrie Finch, and Mark Kozek gave computational evidence that a specific example arising from Izotov’s construction may have no finite cover.",
+    "revision": "c97c9a15e5310a1b645bb4942efd7b4a68ce34b8",
+    "sha256": "1c8f5820cf3520afad5e4da4bb939138e55822f7a751047a1667f975ab89667a"
+  },
+  "source_digest": "1c8f5820cf3520afad5e4da4bb939138e55822f7a751047a1667f975ab89667a",
+  "sources": {
+    "README.md": {
+      "sha256": "1c8f5820cf3520afad5e4da4bb939138e55822f7a751047a1667f975ab89667a"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  ∀ t : ℕ, 0 < t → Odd t →\n    (∀ n : ℕ, 0 < n → ¬ Nat.Prime (2 ^ n * t + 1)) →\n    ∃ N : ℕ, 0 < N ∧ ∀ n : ℕ, 0 < n → 1 < Nat.gcd (2 ^ n * t + 1) N\n",
+    "state": "preparing",
+    "target_digest": "d71733ebac8429fe8d8f8af53dd143ba5785e346392ef5835de6ae1547d5bce9"
+  },
+  "target_id": "proposition"
+}

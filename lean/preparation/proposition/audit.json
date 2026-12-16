@@ -1,0 +1,133 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero is excluded by positivity. One is positive and odd, and fails the composite condition at exponent one.",
+      "clause": "en-multiplier",
+      "conclusion": "The conclusion gives a witness for each multiplier that also satisfies the all-terms composite condition.",
+      "definitions": "The natural-number domain together with strict positivity and oddness represents the positive odd integers.",
+      "dependencies": "This clause uses the natural-number type, its strict order and Mathlib's oddness predicate.",
+      "hypotheses": "The first two conditions on the universally quantified multiplier are strict positivity and oddness.",
+      "nonvacuity": "Selfridge's multiplier 78557 is positive and odd, and its covering primes establish the composite condition.",
+      "quantifiers": "The outer universal quantifier chooses an arbitrary multiplier before the exponent conditions and the witness.",
+      "scope_and_credit": "The upper part of printed page 27 discusses the least such positive multiplier. The registered question is by Erdős and Graham.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero is excluded by positivity. One is positive and odd, and fails the composite condition at exponent one.",
+      "clause": "zh-multiplier",
+      "conclusion": "The conclusion gives a witness for each multiplier that also satisfies the all-terms composite condition.",
+      "definitions": "The natural-number domain together with strict positivity and oddness represents the positive odd integers.",
+      "dependencies": "This clause uses the natural-number type, its strict order and Mathlib's oddness predicate.",
+      "hypotheses": "The first two conditions on the universally quantified multiplier are strict positivity and oddness.",
+      "nonvacuity": "Selfridge's multiplier 78557 is positive and odd, and its covering primes establish the composite condition.",
+      "quantifiers": "The outer universal quantifier chooses an arbitrary multiplier before the exponent conditions and the witness.",
+      "scope_and_credit": "The upper part of printed page 27 discusses the least such positive multiplier. The registered question is by Erdős and Graham.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Exponent one is included and exponent zero is outside the book's range. For an admissible multiplier the zero-exponent term is even and at least four.",
+      "clause": "en-exponents",
+      "conclusion": "The same exponent domain is used for the greatest common divisor condition on the fixed witness.",
+      "definitions": "Each binder uses a natural-number exponent and a strict positivity guard, hence begins with exponent one.",
+      "dependencies": "The exponent domain uses the strict order on natural numbers and the natural exponent in the arithmetic expression.",
+      "hypotheses": "The premise requires compositeness at every exponent in the specified domain.",
+      "nonvacuity": "All positive exponents occur. Checking one full period of the covering primes for 78557 shows the premise is attainable.",
+      "quantifiers": "Two separate universal exponent binders range over the positive naturals, one in the premise and one after the witness is chosen.",
+      "scope_and_credit": "Both quantifiers follow the positive-exponent range on printed page 27. Adding the prime two handles the index's extra zero-exponent term.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Exponent one is included and exponent zero is outside the book's range. For an admissible multiplier the zero-exponent term is even and at least four.",
+      "clause": "zh-exponents",
+      "conclusion": "The same exponent domain is used for the greatest common divisor condition on the fixed witness.",
+      "definitions": "Each binder uses a natural-number exponent and a strict positivity guard, hence begins with exponent one.",
+      "dependencies": "The exponent domain uses the strict order on natural numbers and the natural exponent in the arithmetic expression.",
+      "hypotheses": "The premise requires compositeness at every exponent in the specified domain.",
+      "nonvacuity": "All positive exponents occur. Checking one full period of the covering primes for 78557 shows the premise is attainable.",
+      "quantifiers": "Two separate universal exponent binders range over the positive naturals, one in the premise and one after the witness is chosen.",
+      "scope_and_credit": "Both quantifiers follow the positive-exponent range on printed page 27. Adding the prime two handles the index's extra zero-exponent term.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At multiplier one and exponent one the term is three, so the antecedent fails. Terms zero and one cannot occur.",
+      "clause": "en-composite",
+      "conclusion": "This premise triggers the existence of a common covering witness for the sequence.",
+      "definitions": "The term is two to the exponent times the multiplier plus one. Because it is at least three, nonprimality is equivalent to compositeness.",
+      "dependencies": "The arithmetic term uses natural-number exponentiation, multiplication and addition. Mathlib supplies the natural primality predicate.",
+      "hypotheses": "This premise applies to a positive odd multiplier and uses every positive integer exponent.",
+      "nonvacuity": "For multiplier 78557 a proper small prime divisor is present at each exponent by the periodic covering.",
+      "quantifiers": "Compositeness is required for every positive exponent after the multiplier is fixed.",
+      "scope_and_credit": "The full nonprimality premise is visible in the middle of printed page 27 of the monograph by Erdős and Graham.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At multiplier one and exponent one the term is three, so the antecedent fails. Terms zero and one cannot occur.",
+      "clause": "zh-composite",
+      "conclusion": "This premise triggers the existence of a common covering witness for the sequence.",
+      "definitions": "The term is two to the exponent times the multiplier plus one. Because it is at least three, nonprimality is equivalent to compositeness.",
+      "dependencies": "The arithmetic term uses natural-number exponentiation, multiplication and addition. Mathlib supplies the natural primality predicate.",
+      "hypotheses": "This premise applies to a positive odd multiplier and uses every positive integer exponent.",
+      "nonvacuity": "For multiplier 78557 a proper small prime divisor is present at each exponent by the periodic covering.",
+      "quantifiers": "Compositeness is required for every positive exponent after the multiplier is fixed.",
+      "scope_and_credit": "The full nonprimality premise is visible in the middle of printed page 27 of the monograph by Erdős and Graham.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The witness zero is excluded by a strict positivity condition. The witness one cannot pass the greatest common divisor comparison.",
+      "clause": "en-gcd-witness",
+      "conclusion": "The witness integer shares a divisor greater than one with every sequence term, with the common divisor allowed to vary by exponent.",
+      "definitions": "The conclusion uses the ordinary greatest common divisor on the two positive natural numbers and requires it to exceed one.",
+      "dependencies": "The greatest common divisor is Mathlib's natural-number operation, applied to the same sequence term as in the premise.",
+      "hypotheses": "The witness is required once the fixed positive odd multiplier gives composite terms at every positive exponent.",
+      "nonvacuity": "The product of Selfridge's covering primes is a witness for multiplier 78557. At least one of those primes is a proper divisor of each term.",
+      "quantifiers": "One positive witness can depend on the multiplier and is chosen before the universal quantifier over positive exponents.",
+      "scope_and_credit": "The inequality with one as strict lower bound and the positivity of the witness are specified in the original question on printed page 27.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The witness zero is excluded by a strict positivity condition. The witness one cannot pass the greatest common divisor comparison.",
+      "clause": "zh-gcd-witness",
+      "conclusion": "The witness integer shares a divisor greater than one with every sequence term, with the common divisor allowed to vary by exponent.",
+      "definitions": "The conclusion uses the ordinary greatest common divisor on the two positive natural numbers and requires it to exceed one.",
+      "dependencies": "The greatest common divisor is Mathlib's natural-number operation, applied to the same sequence term as in the premise.",
+      "hypotheses": "The witness is required once the fixed positive odd multiplier gives composite terms at every positive exponent.",
+      "nonvacuity": "The product of Selfridge's covering primes is a witness for multiplier 78557. At least one of those primes is a proper divisor of each term.",
+      "quantifiers": "One positive witness can depend on the multiplier and is chosen before the universal quantifier over positive exponents.",
+      "scope_and_credit": "The inequality with one as strict lower bound and the positivity of the witness are specified in the original question on printed page 27.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An empty set cannot cover even the first term. The product of a finite set of primes is always positive.",
+      "clause": "en-finite-cover",
+      "conclusion": "The witness gives a cover through its prime factors. The product of the primes of a finite cover gives a witness.",
+      "definitions": "Each prime factor of a greatest common divisor above one divides the term and the witness. The witness has finitely many prime divisors.",
+      "dependencies": "The equivalence follows from the existence of a prime factor of each natural number greater than one and divisibility of a finite product.",
+      "hypotheses": "The two formulations use the same multiplier and the same positive-exponent sequence.",
+      "nonvacuity": "The seven primes of Selfridge's example cover all positive exponents by periodic divisibility.",
+      "quantifiers": "A single finite set serves all exponents. For each exponent a prime in that same set can be chosen.",
+      "scope_and_credit": "This restates the exact greatest common divisor condition of Erdős and Graham. The index uses finite prime covers and asks for a counterexample.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An empty set cannot cover even the first term. The product of a finite set of primes is always positive.",
+      "clause": "zh-finite-cover",
+      "conclusion": "The witness gives a cover through its prime factors. The product of the primes of a finite cover gives a witness.",
+      "definitions": "Each prime factor of a greatest common divisor above one divides the term and the witness. The witness has finitely many prime divisors.",
+      "dependencies": "The equivalence follows from the existence of a prime factor of each natural number greater than one and divisibility of a finite product.",
+      "hypotheses": "The two formulations use the same multiplier and the same positive-exponent sequence.",
+      "nonvacuity": "The seven primes of Selfridge's example cover all positive exponents by periodic divisibility.",
+      "quantifiers": "A single finite set serves all exponents. For each exponent a prime in that same set can be chosen.",
+      "scope_and_credit": "This restates the exact greatest common divisor condition of Erdős and Graham. The index uses finite prime covers and asks for a counterexample.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7d8a9de6ffbd92937dc2a28b856720359916732545b3475ab4d6f764f32c709c",
+  "repository": "lean4human/L4H-20261216-045315-DFF2-FinitePrimeCoversForSierpinskiNumbers",
+  "reviewer_operation": "site-review-vOR4Dqih2f1DsZOFpEFDBr5R1q8f-Kdw_FCHrGI0SOA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The two frozen language versions cover the complete question on printed page 27 of the 1980 monograph. Its fixed odd multiplier, all positive exponents, nonprimality premise, positive witness and strict greatest common divisor bound all have exact counterparts in the Lean declaration. The surrounding least-positive-multiplier discussion and the subsequent index definition support the positive domain. A finite cover and the witness integer give one another by prime factors and finite products. For an admissible multiplier, exponent zero adds a composite even term that prime two covers. The index's existential question is consequently the negation of this target. The surrounding questions are independent. The original authors' expectation and their conditional observation about Fermat primes accompany the open question. Izotov's construction and the later finite computations provide background evidence.",
+  "source_digest": "1c8f5820cf3520afad5e4da4bb939138e55822f7a751047a1667f975ab89667a",
+  "target_id": "proposition"
+}

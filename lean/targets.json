@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "d71733ebac8429fe8d8f8af53dd143ba5785e346392ef5835de6ae1547d5bce9",
-      "source": {
-        "revision": "c97c9a15e5310a1b645bb4942efd7b4a68ce34b8",
-        "path": "README.md",
-        "sha256": "1c8f5820cf3520afad5e4da4bb939138e55822f7a751047a1667f975ab89667a",
-        "authors": [
-          "Paul Erdős",
-          "Ronald L. Graham"
-        ],
-        "locator": "Section 3, Covering Congruences, printed page 27, the question beginning with a fixed odd multiplier and positive exponents.",
-        "prior_credit": "Wacław Sierpiński constructed infinitely many examples with finite covering sets. Anatoly S. Izotov proved that certain fourth powers are Sierpiński numbers. Michael Filaseta, Carrie Finch, and Mark Kozek gave computational evidence that a specific example arising from Izotov’s construction may have no finite cover."
-      },
       "reading": {
         "en": {
           "statement": "Let $t$ be a positive odd integer such that $2^n t+1$ is composite for every positive integer $n$. Must there be a positive integer $N$, depending on $t$, such that $\\gcd(2^n t+1,N)>1$ for every positive integer $n$? Equivalently, must there be a finite set of primes such that every term has a divisor in that set?",
@@ -36,7 +23,44 @@
           "title": "谢尔宾斯基数的有限素数覆盖问题",
           "value": "将逐项为合数与同一个有限素数集覆盖所有项的关系固定为可提交 Lean 证明或否证的命题。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "A positive exponent makes every term at least three. The multiplier one fails at exponent one. For any admissible multiplier, the term at exponent zero is even and at least four. Adjoining two to a positive-exponent cover extends it to exponent zero. A witness equal to one cannot satisfy the greatest common divisor bound.",
+        "correspondence": {
+          "conclusion": "For each multiplier satisfying the hypotheses there is a positive integer, chosen before the exponent in the conclusion, whose greatest common divisor with every term is greater than one.",
+          "correspondence": "A common divisor greater than one has a prime factor, so factoring the witness integer supplies a finite prime cover. Conversely the product of the covering primes is a positive witness for the greatest common divisor condition.",
+          "definitions": "The sequence term is the product of the multiplier and the indicated power of two, plus one. On this domain a nonprime term is composite. A finite prime cover supplies at least one prime divisor of each term from a single finite set.",
+          "hypotheses": "The multiplier is a positive odd integer. At every positive integer exponent the corresponding term is composite, expressed as nonprimality in the natural numbers.",
+          "reviewer": "site-review-vOR4Dqih2f1DsZOFpEFDBr5R1q8f-Kdw_FCHrGI0SOA",
+          "scope": "The target follows the universal question on printed page 27. The adjacent Lucas sequence and prime-product questions have separate domains. The index asks for a counterexample to the same universal claim.",
+          "source_statement": "The question on printed page 27 of Erdős and Graham's 1980 monograph asks whether every fixed odd multiplier whose positive-exponent terms are never prime admits one positive integer having greatest common divisor greater than one with every term."
+        },
+        "dependencies": "The fixed declaration imports Mathlib and uses natural-number arithmetic, oddness, primality and greatest common divisors. The correspondence with finite covers uses prime divisibility and finite products.",
+        "domains": "Natural numbers with positivity restrictions represent the multiplier, the exponents and the witness integer. Oddness restricts the multiplier alone. The original page discusses a least positive example, and the index explicitly specifies positive odd multipliers.",
+        "evidence": {
+          "audit_sha256": "4e3dfae96de99e07a5349a84323b800d2c98e01fe9bd1976f254887b644d7dca",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7d8a9de6ffbd92937dc2a28b856720359916732545b3475ab4d6f764f32c709c"
+        },
+        "nonvacuity": "Selfridge's multiplier 78557 supplies an instance. The primes 3, 5, 7, 13, 19, 37 and 73 cover all 36 exponent classes modulo 36, and every term at a positive exponent is larger than each of these primes.",
+        "preparer": "site-publication-c97c9a15e5310a1b645bb4942efd7b4a68ce34b8",
+        "reviewer": "site-review-vOR4Dqih2f1DsZOFpEFDBr5R1q8f-Kdw_FCHrGI0SOA",
+        "source_sha256": "1c8f5820cf3520afad5e4da4bb939138e55822f7a751047a1667f975ab89667a",
+        "target_digest": "d71733ebac8429fe8d8f8af53dd143ba5785e346392ef5835de6ae1547d5bce9"
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Section 3, Covering Congruences, printed page 27, the question beginning with a fixed odd multiplier and positive exponents.",
+        "path": "README.md",
+        "prior_credit": "Wacław Sierpiński constructed infinitely many examples with finite covering sets. Anatoly S. Izotov proved that certain fourth powers are Sierpiński numbers. Michael Filaseta, Carrie Finch, and Mark Kozek gave computational evidence that a specific example arising from Izotov’s construction may have no finite cover.",
+        "revision": "c97c9a15e5310a1b645bb4942efd7b4a68ce34b8",
+        "sha256": "1c8f5820cf3520afad5e4da4bb939138e55822f7a751047a1667f975ab89667a"
+      },
+      "state": "ready",
+      "target_digest": "d71733ebac8429fe8d8f8af53dd143ba5785e346392ef5835de6ae1547d5bce9"
     }
   }
 }
