@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-045315-DFF2-FinitePrimeCoversForSierpinskiNumbers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d71733ebac8429fe8d8f8af53dd143ba5785e346392ef5835de6ae1547d5bce9",
+      "source": {
+        "revision": "074230837df242833e1cf35fdec1f94e886ef44a",
+        "path": "README.md",
+        "sha256": "ad55f5839596a799b9f8aa9b75f6b4655c823d09dc278ad9c5a8b331e5880990",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Section 3, Covering Congruences, printed page 27, the question beginning with a fixed odd multiplier and positive exponents.",
+        "prior_credit": "Wacław Sierpiński constructed infinitely many examples with finite covering sets. Anatoly S. Izotov proved that certain fourth powers are Sierpiński numbers. Michael Filaseta, Carrie Finch, and Mark Kozek gave computational evidence that a specific example arising from Izotov’s construction may have no finite cover."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $t$ be a positive odd integer such that $2^n t+1$ is composite for every positive integer $n$. Must there be a positive integer $N$, depending on $t$, such that $\\gcd(2^n t+1,N)>1$ for every positive integer $n$? Equivalently, must there be a finite set of primes such that every term has a divisor in that set?",
+          "title": "Finite prime covers for Sierpiński numbers",
+          "value": "The formalization asks whether one finite set of prime divisors can account for every term of any such composite sequence."
+        },
+        "zh": {
+          "statement": "设 $t$ 为正奇数，并且对每个正整数 $n$，$2^n t+1$ 都是合数。是否必定存在一个可依赖于 $t$ 的正整数 $N$，使对每个正整数 $n$ 都有 $\\gcd(2^n t+1,N)>1$？等价地，是否必定存在一个有限素数集，使序列每项都能被该集合中的某个素数整除？",
+          "title": "谢尔宾斯基数的有限素数覆盖问题",
+          "value": "将逐项为合数与同一个有限素数集覆盖所有项的关系固定为可提交 Lean 证明或否证的命题。"
+        }
+      }
+    }
+  }
 }
